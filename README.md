@@ -8,8 +8,6 @@ What I'm proudest of is [LiquidProxy](https://liquidproxy.net/), a Rust-based VP
 
 Away from CCBlueX, I tinker with hardware (soldering, modding, occasional KiCad edits) and contribute to VESC. I also use VESC's LispBM support to integrate it with proprietary e-scooter and e-moped hardware from brands like Ninebot and NIU.
 
-## Tech Stack
-
 <p align="center">
   <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/-Rust-26272B?style=flat&logo=rust&logoColor=white" alt="Rust" />
