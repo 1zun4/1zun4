@@ -8,11 +8,9 @@ What I'm proudest of is [LiquidProxy](https://liquidproxy.net/), a Rust-based VP
 
 Away from CCBlueX, I tinker with hardware (soldering, modding, occasional KiCad edits) and contribute to VESC. I also use VESC's LispBM support to integrate it with proprietary e-scooter and e-moped hardware from brands like Ninebot and NIU.
 
----
-
 ## Tech Stack
 
-<div>
+<p align="center">
   <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/-Rust-26272B?style=flat&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/-Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
@@ -20,17 +18,13 @@ Away from CCBlueX, I tinker with hardware (soldering, modding, occasional KiCad 
   <img src="https://img.shields.io/badge/-C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/-Svelte-FF3E00?style=flat&logo=svelte&logoColor=white" alt="Svelte" />
   <img src="https://img.shields.io/badge/-Linux-181A20?style=flat&logo=linux&logoColor=FCC624" alt="Linux" />
-</div>
-
----
+</p>
 
 ## Timeline
 
 <p align="center">
   <img src="assets/timeline.png" alt="Izuna engineering timeline (<2015 to 2026)" width="100%" />
 </p>
-
----
 
 ## Projects
 
@@ -60,21 +54,22 @@ Away from CCBlueX, I tinker with hardware (soldering, modding, occasional KiCad 
 - **CCBlueX Libraries & Add-ons:** [LiquidBounce-Addon-CEF](https://github.com/CCBlueX/LiquidBounce-Addon-CEF), [LiquidBounce-Addon-ScriptAPI](https://github.com/CCBlueX/LiquidBounce-Addon-ScriptAPI), [netty-httpserver](https://github.com/CCBlueX/netty-httpserver), [mc-authlib](https://github.com/CCBlueX/mc-authlib), [rcon_bruteforcer](https://github.com/CCBlueX/rcon_bruteforcer)
 - **Personal & Hardware:** [vesc_scooter_support](https://github.com/1zun4/vesc_scooter_support), [vesc_moped_support](https://github.com/1zun4/vesc_moped_support), [vesc_songs](https://github.com/1zun4/vesc_songs)
 
-### Early Archives (2015–2018)
+<details>
+<summary><strong>Early Archives (2015–2018)</strong></summary>
 
-> I started coding before I ever published anything on GitHub, so unfortunately, even though I tried to recover some of my very old projects, the ones below aren't all of them.
+<br />
+
+> 100% human-written slop from back when copying from StackOverflow was a thing. I started coding before I ever published anything on GitHub, so even after digging through Software Heritage, the ones below aren't all of them.
 
 [EssentialsGreen](https://github.com/CCBlueX/EssentialsGreen), [LoginPlus](https://github.com/CCBlueX/LoginPlus), [NEWGlow](https://github.com/CCBlueX/NEWGlow), [CMDControl](https://github.com/CCBlueX/CMDControl), [NOSCheat](https://github.com/CCBlueX/NOSCheat), [PacMan](https://github.com/CCBlueX/PacMan), [Rapid](https://github.com/CCBlueX/Rapid), [MultiInventory](https://github.com/CCBlueX/MultiInventory), [PluginLoader](https://github.com/CCBlueX/PluginLoader), [AdvanceNoCheat](https://github.com/CCBlueX/AdvanceNoCheat), [AdvancePing](https://github.com/CCBlueX/AdvancePing), [FrameLib](https://github.com/CCBlueX/FrameLib), [Exrief](https://github.com/CCBlueX/Exrief), [Fume](https://github.com/CCBlueX/Fume)
 
----
+</details>
 
 ## Built Entirely by AI
 
 Tools and libraries I prompted and steered without editing the code by hand.
 
-- [zte-cpe-rs](https://github.com/1zun4/zte-cpe-rs), [huawei-cpe-rs](https://github.com/1zun4/huawei-cpe-rs), [frame-tools](https://github.com/1zun4/frame-tools), [agent-usage](https://github.com/1zun4/agent-usage), [mifit-exporter](https://github.com/1zun4/mifit-exporter), [yazio-exporter](https://github.com/1zun4/yazio-exporter), [miband-heart-rate](https://github.com/1zun4/miband-heart-rate)
-
----
+- [agent-vm](https://github.com/1zun4/agent-vm), [agent-usage](https://github.com/1zun4/agent-usage), [zte-cpe-rs](https://github.com/1zun4/zte-cpe-rs), [huawei-cpe-rs](https://github.com/1zun4/huawei-cpe-rs), [frame-tools](https://github.com/1zun4/frame-tools), [mifit-exporter](https://github.com/1zun4/mifit-exporter), [yazio-exporter](https://github.com/1zun4/yazio-exporter), [miband-heart-rate](https://github.com/1zun4/miband-heart-rate)
 
 ## How I Use AI
 
@@ -82,13 +77,13 @@ I wrote in Rust, Java, and Kotlin before coding agents existed, so I'm not relyi
 
 I keep the line clear: projects where I never touched the code live in their own section above, and on repos where agents assist I credit the tools and models in an `Agent:` line on pull requests or using the rules defined by [agent-usage](https://github.com/1zun4/agent-usage).
 
----
-
 ## Links
 
-<div>
+<p align="center">
   <a href="https://ccbluex.net/"><img src="https://img.shields.io/badge/-CCBlueX-0a66c2?style=flat&logo=googlechrome&logoColor=white" alt="CCBlueX website" /></a>
+  <a href="https://liquidproxy.net/"><img src="https://img.shields.io/badge/-LiquidProxy-3B82F6?style=flat&logo=wireguard&logoColor=white" alt="LiquidProxy" /></a>
   <a href="https://x.com/izuna_seikatsu"><img src="https://img.shields.io/badge/-X-000000?style=flat&logo=x&logoColor=white" alt="X profile" /></a>
   <a href="https://www.youtube.com/@CCBlueX"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=flat&logo=youtube&logoColor=white" alt="CCBlueX YouTube" /></a>
   <a href="https://liquidbounce.net/discord"><img src="https://img.shields.io/badge/-Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="LiquidBounce Discord" /></a>
-</div>
+  <a href="https://rollerplausch.com/members/izuna.8178/"><img src="https://img.shields.io/badge/-RollerPlausch-E85D04?style=flat&logo=lightning&logoColor=white" alt="RollerPlausch profile" /></a>
+</p>
