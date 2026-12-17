@@ -51,8 +51,7 @@ Away from CCBlueX, I tinker with hardware (soldering, modding, occasional KiCad 
   </tr>
 </table>
 
-- **CCBlueX Libraries & Add-ons:** [LiquidBounce-Addon-CEF](https://github.com/CCBlueX/LiquidBounce-Addon-CEF), [LiquidBounce-Addon-ScriptAPI](https://github.com/CCBlueX/LiquidBounce-Addon-ScriptAPI), [netty-httpserver](https://github.com/CCBlueX/netty-httpserver), [mc-authlib](https://github.com/CCBlueX/mc-authlib), [rcon_bruteforcer](https://github.com/CCBlueX/rcon_bruteforcer)
-- **Personal & Hardware:** [vesc_scooter_support](https://github.com/1zun4/vesc_scooter_support), [vesc_moped_support](https://github.com/1zun4/vesc_moped_support), [vesc_songs](https://github.com/1zun4/vesc_songs)
+[LiquidBounce-Addon-CEF](https://github.com/CCBlueX/LiquidBounce-Addon-CEF), [LiquidBounce-Addon-ScriptAPI](https://github.com/CCBlueX/LiquidBounce-Addon-ScriptAPI), [netty-httpserver](https://github.com/CCBlueX/netty-httpserver), [mc-authlib](https://github.com/CCBlueX/mc-authlib), [rcon_bruteforcer](https://github.com/CCBlueX/rcon_bruteforcer), [vesc_scooter_support](https://github.com/1zun4/vesc_scooter_support), [vesc_moped_support](https://github.com/1zun4/vesc_moped_support), [vesc_songs](https://github.com/1zun4/vesc_songs)
 
 <details>
 <summary><strong>Early Archives (2015–2018)</strong></summary>
