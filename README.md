@@ -66,7 +66,7 @@ Away from CCBlueX, I tinker with hardware (soldering, modding, occasional KiCad 
 
 Tools and libraries I prompted and steered without editing the code by hand.
 
-- [DocumentManager](https://github.com/1zun4/DocumentManager), [agent-vm](https://github.com/1zun4/agent-vm), [agent-usage](https://github.com/1zun4/agent-usage), [zte-cpe-rs](https://github.com/1zun4/zte-cpe-rs), [huawei-cpe-rs](https://github.com/1zun4/huawei-cpe-rs), [frame-tools](https://github.com/1zun4/frame-tools), [mifit-exporter](https://github.com/1zun4/mifit-exporter), [yazio-exporter](https://github.com/1zun4/yazio-exporter), [miband-heart-rate](https://github.com/1zun4/miband-heart-rate)
+- [DocumentManager](https://github.com/1zun4/DocumentManager), [agent-vm](https://github.com/1zun4/agent-vm), [agent-usage](https://github.com/1zun4/agent-usage), [zte-cpe-rs](https://github.com/1zun4/zte-cpe-rs), [huawei-cpe-rs](https://github.com/1zun4/huawei-cpe-rs), [frame-tools](https://github.com/1zun4/frame-tools), [mifit-exporter](https://github.com/1zun4/mifit-exporter), [yazio-exporter](https://github.com/1zun4/yazio-exporter), [miband-heart-rate](https://github.com/1zun4/miband-heart-rate), [aide-doc](https://github.com/1zun4/aide-doc)
 
 ## How I Use AI
 
